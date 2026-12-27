@@ -1,4 +1,5 @@
 <!-- mirror:start — this top section is specific to the mirror. Everything after mirror:end is the upstream README from cursor/plugins/pstack, unchanged. To sync with upstream, follow MIRROR.md. -->
+个人 AI 编程工程规范。基于 pstack（Poteto，MIT）fork 裁剪：保留原则层与前端/Agent 相关技能，删除团队多 Agent 流程。规范正文见 AGENTS.md。
 <h1 align="center">pstack — standalone mirror</h1>
 
 <p align="center">
